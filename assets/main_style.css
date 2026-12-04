@@ -1,0 +1,145 @@
+a {
+	font-weight: bold;
+	color: #990000;
+}
+
+body {
+	font-family: verdana, helvetica, sans-serif;
+	font-size: 10px;
+	font-style: normal;
+	color: #FFFFFF;
+}
+
+td {
+	font-size: 10px;
+	text-align: left;
+	vertical-align: top;
+}
+
+
+
+.sidebar {
+	font-size: 10px;
+	font-style: normal;
+	font-weight: normal;
+	color: #6B6B6B;
+	padding: 5px 5px 0px;
+}
+
+.footer {
+	font-size: 9px;
+	color: #FFFFFF;
+}
+
+.footer_wrap {
+	padding-right: 5px;
+	padding-left: 5px;
+}
+
+.photoanchor {
+	font-style: normal;
+	font-weight: normal;
+}
+.covershot {
+	border: 1px solid #CC0000;
+}
+.padded {
+	padding: 5px 5px 5px 5px;
+}
+.comic_list {
+	color: #243344;
+	padding: 5px 5px 5px 5px;
+}
+.formerator {
+	font-family: verdana, helvetica, sans-serif;
+	font-size: 10px;
+	color: #284F79;
+}
+.sidebar_text {
+	font-family: verdana, helvetica, sans-serif;
+	font-size: 10px;
+	color: #6B6B6B;	
+}
+.movie_disc_text {
+	color: #000000;
+}
+.press_padded {
+	color: #243344;
+	font-size: 14px;
+	font-weight: bold;
+}
+
+.heading {
+	font-size: 18px;
+	font-weight: bold;
+}
+.title_heading {
+	font-size: 14px;
+	font-weight: bold;
+	color: #243344;
+	padding: 5px 5px 5px 5px;
+}
+.minor_link {
+	font-weight: normal;
+	font-style: normal;
+	font-variant: normal;
+}
+.input {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	color: #243344;
+	border: 1px solid #243344;
+
+}
+.percent {
+	font-size: 8px;
+}
+.formtext {
+	font-size: 10px;
+	font-weight: normal;
+	color: #243344;
+}
+.sidepadding {
+	padding-right: 2px;
+	padding-left: 2px;
+}
+.sidetoppadding {
+	padding: 2px 3px 3px;	
+}
+.errortext {
+	color: #990000;
+	font-weight: bold;
+}
+.lg-padded {
+	padding: 0px 5px;
+}
+.family_text {
+	color: #00181D;
+}
+.sidebar_grey_text {
+	color: #6B6B6B;
+}.onepx {
+	height: 1px;
+}
+
+/*
+     FILE ARCHIVED ON 09:22:57 Feb 03, 2006 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 20:33:12 Dec 04, 2026.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+*/
+/*
+playback timings (ms):
+  capture_cache.get: 0.282
+  captures_list: 0.423
+  exclusion.robots: 0.04
+  exclusion.robots.policy: 0.031
+  esindex: 0.007
+  cdx.remote: 33.857
+  LoadShardBlock: 201.771 (3)
+  PetaboxLoader3.datanode: 157.929 (4)
+  PetaboxLoader3.resolve: 129.023 (2)
+  load_resource: 168.713
+*/

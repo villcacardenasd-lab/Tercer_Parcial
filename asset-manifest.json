@@ -1,0 +1,868 @@
+{
+  "assets": [
+    {
+      "contentType": "text/css",
+      "id": "6f96b0cb339177fb",
+      "kind": "stylesheet",
+      "name": "banner-styles.css",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{2bf78db5-a5cb-48b0-92c3-bf19d823b8d2}\\Temp/browser-use/assets/47e60b00-ff1a-4d3f-bebf-49fadc7d3a38/6f96b0cb339177fb.css",
+      "url": "https://web-static.archive.org/_static/css/banner-styles.css?v=1utQkbB3"
+    },
+    {
+      "contentType": "text/css",
+      "id": "264b6770f2240e3f",
+      "kind": "stylesheet",
+      "name": "iconochive.css",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{2bf78db5-a5cb-48b0-92c3-bf19d823b8d2}\\Temp/browser-use/assets/47e60b00-ff1a-4d3f-bebf-49fadc7d3a38/264b6770f2240e3f.css",
+      "url": "https://web-static.archive.org/_static/css/iconochive.css?v=3PDvdIFv"
+    },
+    {
+      "contentType": "",
+      "id": "c86631454967e740",
+      "kind": "stylesheet",
+      "name": "main_style.css",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{2bf78db5-a5cb-48b0-92c3-bf19d823b8d2}\\Temp/browser-use/assets/47e60b00-ff1a-4d3f-bebf-49fadc7d3a38/c86631454967e740.css",
+      "url": "https://web.archive.org/web/20060130094917cs_/http://www.marvel.com/globals/main_style.css"
+    },
+    {
+      "contentType": "image/png",
+      "id": "ce65bb221a4e9dc1",
+      "kind": "image",
+      "name": "wayback-toolbar-logo-150.png",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{2bf78db5-a5cb-48b0-92c3-bf19d823b8d2}\\Temp/browser-use/assets/47e60b00-ff1a-4d3f-bebf-49fadc7d3a38/ce65bb221a4e9dc1.png",
+      "url": "https://web-static.archive.org/_static/images/toolbar/wayback-toolbar-logo-150.png"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "8f40d6b0a08d2618",
+      "kind": "image",
+      "name": "loading.gif",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{2bf78db5-a5cb-48b0-92c3-bf19d823b8d2}\\Temp/browser-use/assets/47e60b00-ff1a-4d3f-bebf-49fadc7d3a38/8f40d6b0a08d2618.gif",
+      "url": "https://web-static.archive.org/_static/images/loading.gif"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "bb7c5587dbbae71b",
+      "kind": "image",
+      "name": "spacer.gif",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{2bf78db5-a5cb-48b0-92c3-bf19d823b8d2}\\Temp/browser-use/assets/47e60b00-ff1a-4d3f-bebf-49fadc7d3a38/bb7c5587dbbae71b.gif",
+      "url": "https://web.archive.org/web/20060130094917im_/http://www.marvel.com/globals/spacer.gif"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "39ab45b83c94c962",
+      "kind": "image",
+      "name": "spidey_stick.gif",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{2bf78db5-a5cb-48b0-92c3-bf19d823b8d2}\\Temp/browser-use/assets/47e60b00-ff1a-4d3f-bebf-49fadc7d3a38/39ab45b83c94c962.gif",
+      "url": "https://web.archive.org/web/20060130094917im_/http://www.marvel.com/globals/1-26_nav/spidey_stick.gif"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "5f70a0cf3606d7ce",
+      "kind": "image",
+      "name": "comics.gif",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{2bf78db5-a5cb-48b0-92c3-bf19d823b8d2}\\Temp/browser-use/assets/47e60b00-ff1a-4d3f-bebf-49fadc7d3a38/5f70a0cf3606d7ce.gif",
+      "url": "https://web.archive.org/web/20060130094917im_/http://www.marvel.com/globals/1-26_nav/comics.gif"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "20cf5816cfd8b685",
+      "kind": "image",
+      "name": "logo.gif",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{2bf78db5-a5cb-48b0-92c3-bf19d823b8d2}\\Temp/browser-use/assets/47e60b00-ff1a-4d3f-bebf-49fadc7d3a38/20cf5816cfd8b685.gif",
+      "url": "https://web.archive.org/web/20060130094917im_/http://www.marvel.com/globals/1-26_nav/logo.gif"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "38db7cc4f71dfe0f",
+      "kind": "image",
+      "name": "movies_tv.gif",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{2bf78db5-a5cb-48b0-92c3-bf19d823b8d2}\\Temp/browser-use/assets/47e60b00-ff1a-4d3f-bebf-49fadc7d3a38/38db7cc4f71dfe0f.gif",
+      "url": "https://web.archive.org/web/20060130094917im_/http://www.marvel.com/globals/1-26_nav/movies_tv.gif"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "c03338b45055b4ba",
+      "kind": "image",
+      "name": "marvel_u.gif",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{2bf78db5-a5cb-48b0-92c3-bf19d823b8d2}\\Temp/browser-use/assets/47e60b00-ff1a-4d3f-bebf-49fadc7d3a38/c03338b45055b4ba.gif",
+      "url": "https://web.archive.org/web/20060130094917im_/http://www.marvel.com/globals/1-26_nav/marvel_u.gif"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "53459882d2cd1829",
+      "kind": "image",
+      "name": "toybiz.gif",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{2bf78db5-a5cb-48b0-92c3-bf19d823b8d2}\\Temp/browser-use/assets/47e60b00-ff1a-4d3f-bebf-49fadc7d3a38/53459882d2cd1829.gif",
+      "url": "https://web.archive.org/web/20060130094917im_/http://www.marvel.com/globals/1-26_nav/toybiz.gif"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "f26badf73752beb0",
+      "kind": "image",
+      "name": "go.gif",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{2bf78db5-a5cb-48b0-92c3-bf19d823b8d2}\\Temp/browser-use/assets/47e60b00-ff1a-4d3f-bebf-49fadc7d3a38/f26badf73752beb0.gif",
+      "url": "https://web.archive.org/web/20060130094917im_/http://www.marvel.com/globals/images/go.gif"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "d1f0732271a8c80b",
+      "kind": "image",
+      "name": "digitalcomic.gif",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{2bf78db5-a5cb-48b0-92c3-bf19d823b8d2}\\Temp/browser-use/assets/47e60b00-ff1a-4d3f-bebf-49fadc7d3a38/d1f0732271a8c80b.gif",
+      "url": "https://web.archive.org/web/20060130094917im_/http://www.marvel.com/globals/images/digitalcomic.gif"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "b8f81eda947db53e",
+      "kind": "image",
+      "name": "about.gif",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{2bf78db5-a5cb-48b0-92c3-bf19d823b8d2}\\Temp/browser-use/assets/47e60b00-ff1a-4d3f-bebf-49fadc7d3a38/b8f81eda947db53e.gif",
+      "url": "https://web.archive.org/web/20060130094917im_/http://www.marvel.com/globals/1-26_nav/about.gif"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "b762ad8ad0cd8671",
+      "kind": "image",
+      "name": "comics_on_sale.gif",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{2bf78db5-a5cb-48b0-92c3-bf19d823b8d2}\\Temp/browser-use/assets/47e60b00-ff1a-4d3f-bebf-49fadc7d3a38/b762ad8ad0cd8671.gif",
+      "url": "https://web.archive.org/web/20060130094917im_/http://www.marvel.com/globals/1-26_nav/comics_on_sale.gif"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "f0c590c883dae835",
+      "kind": "image",
+      "name": "wallpaper.gif",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{2bf78db5-a5cb-48b0-92c3-bf19d823b8d2}\\Temp/browser-use/assets/47e60b00-ff1a-4d3f-bebf-49fadc7d3a38/f0c590c883dae835.gif",
+      "url": "https://web.archive.org/web/20060130094917im_/http://www.marvel.com/globals/1-26_nav/wallpaper.gif"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "fa64d64bc3bf744c",
+      "kind": "image",
+      "name": "marvel_co_uk_new.gif",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{2bf78db5-a5cb-48b0-92c3-bf19d823b8d2}\\Temp/browser-use/assets/47e60b00-ff1a-4d3f-bebf-49fadc7d3a38/fa64d64bc3bf744c.gif",
+      "url": "https://web.archive.org/web/20060130094917im_/http://www.marvel.com/globals/nav_buttons/marvel_co_uk_new.gif"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "c028eeb6488ed2cf",
+      "kind": "image",
+      "name": "marvelmobile_new.gif",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{2bf78db5-a5cb-48b0-92c3-bf19d823b8d2}\\Temp/browser-use/assets/47e60b00-ff1a-4d3f-bebf-49fadc7d3a38/c028eeb6488ed2cf.gif",
+      "url": "https://web.archive.org/web/20060130094917im_/http://www.marvel.com/globals/nav_buttons/marvelmobile_new.gif"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "54ad345d14a1b237",
+      "kind": "image",
+      "name": "subscribe.gif",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{2bf78db5-a5cb-48b0-92c3-bf19d823b8d2}\\Temp/browser-use/assets/47e60b00-ff1a-4d3f-bebf-49fadc7d3a38/54ad345d14a1b237.gif",
+      "url": "https://web.archive.org/web/20060130094917im_/http://www.marvel.com/globals/nav_buttons/subscribe.gif"
+    },
+    {
+      "contentType": "image/jpeg",
+      "id": "ad90e9fd25dc2fc9",
+      "kind": "image",
+      "name": "newavengers_banner.jpg",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{2bf78db5-a5cb-48b0-92c3-bf19d823b8d2}\\Temp/browser-use/assets/47e60b00-ff1a-4d3f-bebf-49fadc7d3a38/ad90e9fd25dc2fc9.jpg",
+      "url": "https://web.archive.org/web/20060130094917im_/http://www.marvel.com/frontpage/images/newavengers_banner.jpg"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "dca52119ccfd013e",
+      "kind": "image",
+      "name": "shop.gif",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{2bf78db5-a5cb-48b0-92c3-bf19d823b8d2}\\Temp/browser-use/assets/47e60b00-ff1a-4d3f-bebf-49fadc7d3a38/dca52119ccfd013e.gif",
+      "url": "https://web.archive.org/web/20060130094917im_/http://www.marvel.com/globals/nav_buttons/shop.gif"
+    },
+    {
+      "contentType": "image/jpeg",
+      "id": "0a40cc06c6ad8263",
+      "kind": "image",
+      "name": "NEW%20AVENGERS_16image_small.jpg",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{2bf78db5-a5cb-48b0-92c3-bf19d823b8d2}\\Temp/browser-use/assets/47e60b00-ff1a-4d3f-bebf-49fadc7d3a38/0a40cc06c6ad8263.jpg",
+      "url": "https://web.archive.org/web/20060130094917im_/http://www.marvel.com/comics/onsale/covers/uploaded/NEW%20AVENGERS_16image_small.jpg"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "745c346075f4ca6a",
+      "kind": "image",
+      "name": "newavengers_text.gif",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{2bf78db5-a5cb-48b0-92c3-bf19d823b8d2}\\Temp/browser-use/assets/47e60b00-ff1a-4d3f-bebf-49fadc7d3a38/745c346075f4ca6a.gif",
+      "url": "https://web.archive.org/web/20060130094917im_/http://www.marvel.com/frontpage/images/newavengers_text.gif"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "65433aef1c478053",
+      "kind": "image",
+      "name": "nextwave_text.gif",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{2bf78db5-a5cb-48b0-92c3-bf19d823b8d2}\\Temp/browser-use/assets/47e60b00-ff1a-4d3f-bebf-49fadc7d3a38/65433aef1c478053.gif",
+      "url": "https://web.archive.org/web/20060130094917im_/http://www.marvel.com/frontpage/images/nextwave_text.gif"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "bbea3679ae88c77d",
+      "kind": "image",
+      "name": "x3_text.gif",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{2bf78db5-a5cb-48b0-92c3-bf19d823b8d2}\\Temp/browser-use/assets/47e60b00-ff1a-4d3f-bebf-49fadc7d3a38/bbea3679ae88c77d.gif",
+      "url": "https://web.archive.org/web/20060130094917im_/http://www.marvel.com/frontpage/images/x3_text.gif"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "23445f2043c060e9",
+      "kind": "image",
+      "name": "legends_fs_text.gif",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{2bf78db5-a5cb-48b0-92c3-bf19d823b8d2}\\Temp/browser-use/assets/47e60b00-ff1a-4d3f-bebf-49fadc7d3a38/23445f2043c060e9.gif",
+      "url": "https://web.archive.org/web/20060130094917im_/http://www.marvel.com/frontpage/images/legends_fs_text.gif"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "78c02767c195aa69",
+      "kind": "image",
+      "name": "submit.gif",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{2bf78db5-a5cb-48b0-92c3-bf19d823b8d2}\\Temp/browser-use/assets/47e60b00-ff1a-4d3f-bebf-49fadc7d3a38/78c02767c195aa69.gif",
+      "url": "https://web.archive.org/web/20060130094917im_/http://www.marvel.com/publishing/stories/images/submit.gif"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "8d50b3d9452adde2",
+      "kind": "image",
+      "name": "wolverine_origins_text.gif",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{2bf78db5-a5cb-48b0-92c3-bf19d823b8d2}\\Temp/browser-use/assets/47e60b00-ff1a-4d3f-bebf-49fadc7d3a38/8d50b3d9452adde2.gif",
+      "url": "https://web.archive.org/web/20060130094917im_/http://www.marvel.com/frontpage/images/wolverine_origins_text.gif"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "2e8f56ce721e8782",
+      "kind": "image",
+      "name": "annihilation_text.gif",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{2bf78db5-a5cb-48b0-92c3-bf19d823b8d2}\\Temp/browser-use/assets/47e60b00-ff1a-4d3f-bebf-49fadc7d3a38/2e8f56ce721e8782.gif",
+      "url": "https://web.archive.org/web/20060130094917im_/http://www.marvel.com/frontpage/images/annihilation_text.gif"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "c3609e1d0223c905",
+      "kind": "image",
+      "name": "ironspidey_text.gif",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{2bf78db5-a5cb-48b0-92c3-bf19d823b8d2}\\Temp/browser-use/assets/47e60b00-ff1a-4d3f-bebf-49fadc7d3a38/c3609e1d0223c905.gif",
+      "url": "https://web.archive.org/web/20060130094917im_/http://www.marvel.com/frontpage/images/ironspidey_text.gif"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "40c94fe80454e5a1",
+      "kind": "image",
+      "name": "digital_comics_text.gif",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{2bf78db5-a5cb-48b0-92c3-bf19d823b8d2}\\Temp/browser-use/assets/47e60b00-ff1a-4d3f-bebf-49fadc7d3a38/40c94fe80454e5a1.gif",
+      "url": "https://web.archive.org/web/20060130094917im_/http://www.marvel.com/frontpage/images/digital_comics_text.gif"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "2642d9ff9e1a1523",
+      "kind": "image",
+      "name": "sm_other.gif",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{2bf78db5-a5cb-48b0-92c3-bf19d823b8d2}\\Temp/browser-use/assets/47e60b00-ff1a-4d3f-bebf-49fadc7d3a38/2642d9ff9e1a1523.gif",
+      "url": "https://web.archive.org/web/20060130094917im_/http://www.marvel.com/frontpage/images/sm_other.gif"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "332049ab6372ef43",
+      "kind": "image",
+      "name": "also_on_marvel.gif",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{2bf78db5-a5cb-48b0-92c3-bf19d823b8d2}\\Temp/browser-use/assets/47e60b00-ff1a-4d3f-bebf-49fadc7d3a38/332049ab6372ef43.gif",
+      "url": "https://web.archive.org/web/20060130094917im_/http://www.marvel.com/globals/also_on_marvel.gif"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "f418422967523408",
+      "kind": "image",
+      "name": "decimation.gif",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{2bf78db5-a5cb-48b0-92c3-bf19d823b8d2}\\Temp/browser-use/assets/47e60b00-ff1a-4d3f-bebf-49fadc7d3a38/f418422967523408.gif",
+      "url": "https://web.archive.org/web/20060130094917im_/http://www.marvel.com/frontpage/images/decimation.gif"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "a7f2974608becc26",
+      "kind": "image",
+      "name": "x3_img.gif",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{2bf78db5-a5cb-48b0-92c3-bf19d823b8d2}\\Temp/browser-use/assets/47e60b00-ff1a-4d3f-bebf-49fadc7d3a38/a7f2974608becc26.gif",
+      "url": "https://web.archive.org/web/20060130094917im_/http://www.marvel.com/globals/tout_images/heads/x3_img.gif"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "e8493e25480ee86e",
+      "kind": "image",
+      "name": "ult_av_text.gif",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{2bf78db5-a5cb-48b0-92c3-bf19d823b8d2}\\Temp/browser-use/assets/47e60b00-ff1a-4d3f-bebf-49fadc7d3a38/e8493e25480ee86e.gif",
+      "url": "https://web.archive.org/web/20060130094917im_/http://www.marvel.com/frontpage/images/ult_av_text.gif"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "7370dba8248c095f",
+      "kind": "image",
+      "name": "x3grey.gif",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{2bf78db5-a5cb-48b0-92c3-bf19d823b8d2}\\Temp/browser-use/assets/47e60b00-ff1a-4d3f-bebf-49fadc7d3a38/7370dba8248c095f.gif",
+      "url": "https://web.archive.org/web/20060130094917im_/http://www.marvel.com/globals/tout_images/grey/x3grey.gif"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "c56171adc4d6b0c2",
+      "kind": "image",
+      "name": "ultaveng_img.gif",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{2bf78db5-a5cb-48b0-92c3-bf19d823b8d2}\\Temp/browser-use/assets/47e60b00-ff1a-4d3f-bebf-49fadc7d3a38/c56171adc4d6b0c2.gif",
+      "url": "https://web.archive.org/web/20060130094917im_/http://www.marvel.com/globals/tout_images/heads/ultaveng_img.gif"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "e8a18dfdefb08e50",
+      "kind": "image",
+      "name": "ult_av.gif",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{2bf78db5-a5cb-48b0-92c3-bf19d823b8d2}\\Temp/browser-use/assets/47e60b00-ff1a-4d3f-bebf-49fadc7d3a38/e8a18dfdefb08e50.gif",
+      "url": "https://web.archive.org/web/20060130094917im_/http://www.marvel.com/globals/tout_images/grey/ult_av.gif"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "a27e0db18495426e",
+      "kind": "image",
+      "name": "new_subs.gif",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{2bf78db5-a5cb-48b0-92c3-bf19d823b8d2}\\Temp/browser-use/assets/47e60b00-ff1a-4d3f-bebf-49fadc7d3a38/a27e0db18495426e.gif",
+      "url": "https://web.archive.org/web/20060130094917im_/http://www.marvel.com/globals/tout_images/heads/new_subs.gif"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "4d5e9596cba0c2ba",
+      "kind": "image",
+      "name": "catalog.gif",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{2bf78db5-a5cb-48b0-92c3-bf19d823b8d2}\\Temp/browser-use/assets/47e60b00-ff1a-4d3f-bebf-49fadc7d3a38/4d5e9596cba0c2ba.gif",
+      "url": "https://web.archive.org/web/20060130094917im_/http://www.marvel.com/globals/tout_images/grey/catalog.gif"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "8b747666aad95aef",
+      "kind": "image",
+      "name": "thing.gif",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{2bf78db5-a5cb-48b0-92c3-bf19d823b8d2}\\Temp/browser-use/assets/47e60b00-ff1a-4d3f-bebf-49fadc7d3a38/8b747666aad95aef.gif",
+      "url": "https://web.archive.org/web/20060130094917im_/http://www.marvel.com/globals/tout_images/heads/thing.gif"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "1cff565a6b580098",
+      "kind": "image",
+      "name": "customgeargrey.gif",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{2bf78db5-a5cb-48b0-92c3-bf19d823b8d2}\\Temp/browser-use/assets/47e60b00-ff1a-4d3f-bebf-49fadc7d3a38/1cff565a6b580098.gif",
+      "url": "https://web.archive.org/web/20060130094917im_/http://www.marvel.com/globals/tout_images/grey/customgeargrey.gif"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "4872f8590be41aa0",
+      "kind": "image",
+      "name": "rss_tout.gif",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{2bf78db5-a5cb-48b0-92c3-bf19d823b8d2}\\Temp/browser-use/assets/47e60b00-ff1a-4d3f-bebf-49fadc7d3a38/4872f8590be41aa0.gif",
+      "url": "https://web.archive.org/web/20060130094917im_/http://www.marvel.com/globals/tout_images/grey/rss_tout.gif"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "12341ec573da3bbe",
+      "kind": "image",
+      "name": "subscriptions_grey.gif",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{2bf78db5-a5cb-48b0-92c3-bf19d823b8d2}\\Temp/browser-use/assets/47e60b00-ff1a-4d3f-bebf-49fadc7d3a38/12341ec573da3bbe.gif",
+      "url": "https://web.archive.org/web/20060130094917im_/http://www.marvel.com/globals/tout_images/grey/subscriptions_grey.gif"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "1c37146fa87cbbb4",
+      "kind": "image",
+      "name": "wallpaper_grey.gif",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{2bf78db5-a5cb-48b0-92c3-bf19d823b8d2}\\Temp/browser-use/assets/47e60b00-ff1a-4d3f-bebf-49fadc7d3a38/1c37146fa87cbbb4.gif",
+      "url": "https://web.archive.org/web/20060130094917im_/http://www.marvel.com/globals/tout_images/grey/wallpaper_grey.gif"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "f4b4e0e68e2e4cf4",
+      "kind": "image",
+      "name": "spider-man.gif",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{2bf78db5-a5cb-48b0-92c3-bf19d823b8d2}\\Temp/browser-use/assets/47e60b00-ff1a-4d3f-bebf-49fadc7d3a38/f4b4e0e68e2e4cf4.gif",
+      "url": "https://web.archive.org/web/20060130094917im_/http://www.marvel.com/globals/tout_images/grey/spider-man.gif"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "1be2c8a4d6c20ba6",
+      "kind": "image",
+      "name": "marvel_universe.gif",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{2bf78db5-a5cb-48b0-92c3-bf19d823b8d2}\\Temp/browser-use/assets/47e60b00-ff1a-4d3f-bebf-49fadc7d3a38/1be2c8a4d6c20ba6.gif",
+      "url": "https://web.archive.org/web/20060130094917im_/http://www.marvel.com/globals/tout_images/grey/marvel_universe.gif"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "e7012f7bfc237b1b",
+      "kind": "image",
+      "name": "feedback.gif",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{2bf78db5-a5cb-48b0-92c3-bf19d823b8d2}\\Temp/browser-use/assets/47e60b00-ff1a-4d3f-bebf-49fadc7d3a38/e7012f7bfc237b1b.gif",
+      "url": "https://web.archive.org/web/20060130094917im_/http://www.marvel.com/globals/tout_images/grey/feedback.gif"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "81ef87a4676a173e",
+      "kind": "image",
+      "name": "footer_bottom1.gif",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{2bf78db5-a5cb-48b0-92c3-bf19d823b8d2}\\Temp/browser-use/assets/47e60b00-ff1a-4d3f-bebf-49fadc7d3a38/81ef87a4676a173e.gif",
+      "url": "https://web.archive.org/web/20060130094917im_/http://www.marvel.com/globals/footer_bottom1.gif"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "8c3b7ac36dfceaef",
+      "kind": "image",
+      "name": "comic_shop_locator.gif",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{2bf78db5-a5cb-48b0-92c3-bf19d823b8d2}\\Temp/browser-use/assets/47e60b00-ff1a-4d3f-bebf-49fadc7d3a38/8c3b7ac36dfceaef.gif",
+      "url": "https://web.archive.org/web/20060130094917im_/http://www.marvel.com/globals/1-26_nav/comic_shop_locator.gif"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "d110480a26ca68d3",
+      "kind": "image",
+      "name": "footer_bottom2.gif",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{2bf78db5-a5cb-48b0-92c3-bf19d823b8d2}\\Temp/browser-use/assets/47e60b00-ff1a-4d3f-bebf-49fadc7d3a38/d110480a26ca68d3.gif",
+      "url": "https://web.archive.org/web/20060130094917im_/http://www.marvel.com/globals/footer_bottom2.gif"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "03a5cdd6ad8b7bce",
+      "kind": "image",
+      "name": "tableright.gif",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{2bf78db5-a5cb-48b0-92c3-bf19d823b8d2}\\Temp/browser-use/assets/47e60b00-ff1a-4d3f-bebf-49fadc7d3a38/03a5cdd6ad8b7bce.gif",
+      "url": "https://web.archive.org/web/20060130094917im_/http://www.marvel.com/globals/tableright.gif"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "5ef69797091ead97",
+      "kind": "image",
+      "name": "tableleft.gif",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{2bf78db5-a5cb-48b0-92c3-bf19d823b8d2}\\Temp/browser-use/assets/47e60b00-ff1a-4d3f-bebf-49fadc7d3a38/5ef69797091ead97.gif",
+      "url": "https://web.archive.org/web/20060130094917im_/http://www.marvel.com/globals/tableleft.gif"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "36ebabb2120528ad",
+      "kind": "image",
+      "name": "tabletop.gif",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{2bf78db5-a5cb-48b0-92c3-bf19d823b8d2}\\Temp/browser-use/assets/47e60b00-ff1a-4d3f-bebf-49fadc7d3a38/36ebabb2120528ad.gif",
+      "url": "https://web.archive.org/web/20060130094917im_/http://www.marvel.com/globals/tabletop.gif"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "57cad2dd72a630ee",
+      "kind": "image",
+      "name": "tablebottom.gif",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{2bf78db5-a5cb-48b0-92c3-bf19d823b8d2}\\Temp/browser-use/assets/47e60b00-ff1a-4d3f-bebf-49fadc7d3a38/57cad2dd72a630ee.gif",
+      "url": "https://web.archive.org/web/20060130094917im_/http://www.marvel.com/globals/tablebottom.gif"
+    },
+    {
+      "contentType": "image/jpeg",
+      "id": "19656dff3cf02f0e",
+      "kind": "image",
+      "name": "newavengers_bg.jpg",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{2bf78db5-a5cb-48b0-92c3-bf19d823b8d2}\\Temp/browser-use/assets/47e60b00-ff1a-4d3f-bebf-49fadc7d3a38/19656dff3cf02f0e.jpg",
+      "url": "https://web.archive.org/web/20060130094917im_/http://www.marvel.com/frontpage/images/newavengers_bg.jpg"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "eff6d1f541bbe5b3",
+      "kind": "image",
+      "name": "spidey_crawl_bg.gif",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{2bf78db5-a5cb-48b0-92c3-bf19d823b8d2}\\Temp/browser-use/assets/47e60b00-ff1a-4d3f-bebf-49fadc7d3a38/eff6d1f541bbe5b3.gif",
+      "url": "https://web.archive.org/web/20060130094917im_/http://www.marvel.com/globals/1-26_nav/spidey_crawl_bg.gif"
+    },
+    {
+      "contentType": "image/jpeg",
+      "id": "bbc7640c700fe3f7",
+      "kind": "image",
+      "name": "torch_bg.jpg",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{2bf78db5-a5cb-48b0-92c3-bf19d823b8d2}\\Temp/browser-use/assets/47e60b00-ff1a-4d3f-bebf-49fadc7d3a38/bbc7640c700fe3f7.jpg",
+      "url": "https://web.archive.org/web/20060130094917im_/http://www.marvel.com/globals/images/torch_bg.jpg"
+    },
+    {
+      "contentType": "image/x-icon",
+      "id": "7a882e1529a32eed",
+      "kind": "image",
+      "name": "favicon.ico",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{2bf78db5-a5cb-48b0-92c3-bf19d823b8d2}\\Temp/browser-use/assets/47e60b00-ff1a-4d3f-bebf-49fadc7d3a38/7a882e1529a32eed.ico",
+      "url": "https://web.archive.org/web/20060130094917im_/http://www.marvel.com/favicon.ico"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "0f200821e15ef739",
+      "kind": "image",
+      "name": "movies_tv_title.gif",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{ee5daa20-a7b8-493c-b6f1-f3efee61de1d}\\Temp/browser-use/assets/6e240fcd-be65-4f25-889e-e416d8ff97f5/0f200821e15ef739.gif",
+      "url": "https://web.archive.org/web/20060203092139im_/http://www.marvel.com/media/images/movies_tv_title.gif"
+    },
+    {
+      "contentType": "image/jpeg",
+      "id": "7e2a671dd20e8886",
+      "kind": "image",
+      "name": "x3_film.jpg",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{ee5daa20-a7b8-493c-b6f1-f3efee61de1d}\\Temp/browser-use/assets/6e240fcd-be65-4f25-889e-e416d8ff97f5/7e2a671dd20e8886.jpg",
+      "url": "https://web.archive.org/web/20060203092139im_/http://www.marvel.com/media/images/x3_film.jpg"
+    },
+    {
+      "contentType": "image/jpeg",
+      "id": "7ec1b84e83e46e95",
+      "kind": "image",
+      "name": "x3_thm_01.jpg",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{ee5daa20-a7b8-493c-b6f1-f3efee61de1d}\\Temp/browser-use/assets/6e240fcd-be65-4f25-889e-e416d8ff97f5/7ec1b84e83e46e95.jpg",
+      "url": "https://web.archive.org/web/20060203092139im_/http://www.marvel.com/media/images/x3_thm_01.jpg"
+    },
+    {
+      "contentType": "image/jpeg",
+      "id": "6b923bf354bcec7a",
+      "kind": "image",
+      "name": "x3_thm_02.jpg",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{ee5daa20-a7b8-493c-b6f1-f3efee61de1d}\\Temp/browser-use/assets/6e240fcd-be65-4f25-889e-e416d8ff97f5/6b923bf354bcec7a.jpg",
+      "url": "https://web.archive.org/web/20060203092139im_/http://www.marvel.com/media/images/x3_thm_02.jpg"
+    },
+    {
+      "contentType": "image/jpeg",
+      "id": "65608bb83a97929c",
+      "kind": "image",
+      "name": "x3_thm_04.jpg",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{ee5daa20-a7b8-493c-b6f1-f3efee61de1d}\\Temp/browser-use/assets/6e240fcd-be65-4f25-889e-e416d8ff97f5/65608bb83a97929c.jpg",
+      "url": "https://web.archive.org/web/20060203092139im_/http://www.marvel.com/media/images/x3_thm_04.jpg"
+    },
+    {
+      "contentType": "image/jpeg",
+      "id": "0ad11f14989a4630",
+      "kind": "image",
+      "name": "x3_thm_03.jpg",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{ee5daa20-a7b8-493c-b6f1-f3efee61de1d}\\Temp/browser-use/assets/6e240fcd-be65-4f25-889e-e416d8ff97f5/0ad11f14989a4630.jpg",
+      "url": "https://web.archive.org/web/20060203092139im_/http://www.marvel.com/media/images/x3_thm_03.jpg"
+    },
+    {
+      "contentType": "image/jpeg",
+      "id": "b899b772ddac4d3d",
+      "kind": "image",
+      "name": "x3_thm_05.jpg",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{ee5daa20-a7b8-493c-b6f1-f3efee61de1d}\\Temp/browser-use/assets/6e240fcd-be65-4f25-889e-e416d8ff97f5/b899b772ddac4d3d.jpg",
+      "url": "https://web.archive.org/web/20060203092139im_/http://www.marvel.com/media/images/x3_thm_05.jpg"
+    },
+    {
+      "contentType": "image/jpeg",
+      "id": "134b1f5479ff9c2c",
+      "kind": "image",
+      "name": "x3_header.jpg",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{ee5daa20-a7b8-493c-b6f1-f3efee61de1d}\\Temp/browser-use/assets/6e240fcd-be65-4f25-889e-e416d8ff97f5/134b1f5479ff9c2c.jpg",
+      "url": "https://web.archive.org/web/20060203092139im_/http://www.marvel.com/media/images/x3_header.jpg"
+    },
+    {
+      "contentType": "image/jpeg",
+      "id": "ddad4235341834c6",
+      "kind": "image",
+      "name": "x3_banner.jpg",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{ee5daa20-a7b8-493c-b6f1-f3efee61de1d}\\Temp/browser-use/assets/6e240fcd-be65-4f25-889e-e416d8ff97f5/ddad4235341834c6.jpg",
+      "url": "https://web.archive.org/web/20060203092139im_/http://www.marvel.com/media/images/x3_banner.jpg"
+    },
+    {
+      "contentType": "image/jpeg",
+      "id": "bfcb1209fd367d2e",
+      "kind": "image",
+      "name": "x3_thm_06.jpg",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{ee5daa20-a7b8-493c-b6f1-f3efee61de1d}\\Temp/browser-use/assets/6e240fcd-be65-4f25-889e-e416d8ff97f5/bfcb1209fd367d2e.jpg",
+      "url": "https://web.archive.org/web/20060203092139im_/http://www.marvel.com/media/images/x3_thm_06.jpg"
+    },
+    {
+      "contentType": "image/jpeg",
+      "id": "707a83bf25d046da",
+      "kind": "image",
+      "name": "x3_thm_07.jpg",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{ee5daa20-a7b8-493c-b6f1-f3efee61de1d}\\Temp/browser-use/assets/6e240fcd-be65-4f25-889e-e416d8ff97f5/707a83bf25d046da.jpg",
+      "url": "https://web.archive.org/web/20060203092139im_/http://www.marvel.com/media/images/x3_thm_07.jpg"
+    },
+    {
+      "contentType": "image/jpeg",
+      "id": "24c0113005c7e81e",
+      "kind": "image",
+      "name": "x3_thm_10.jpg",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{ee5daa20-a7b8-493c-b6f1-f3efee61de1d}\\Temp/browser-use/assets/6e240fcd-be65-4f25-889e-e416d8ff97f5/24c0113005c7e81e.jpg",
+      "url": "https://web.archive.org/web/20060203092139im_/http://www.marvel.com/media/images/x3_thm_10.jpg"
+    },
+    {
+      "contentType": "image/jpeg",
+      "id": "f8a2b37ede53fee0",
+      "kind": "image",
+      "name": "x3_thm_08.jpg",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{ee5daa20-a7b8-493c-b6f1-f3efee61de1d}\\Temp/browser-use/assets/6e240fcd-be65-4f25-889e-e416d8ff97f5/f8a2b37ede53fee0.jpg",
+      "url": "https://web.archive.org/web/20060203092139im_/http://www.marvel.com/media/images/x3_thm_08.jpg"
+    },
+    {
+      "contentType": "image/jpeg",
+      "id": "23d3836ac21d1b00",
+      "kind": "image",
+      "name": "x3_thm_11.jpg",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{ee5daa20-a7b8-493c-b6f1-f3efee61de1d}\\Temp/browser-use/assets/6e240fcd-be65-4f25-889e-e416d8ff97f5/23d3836ac21d1b00.jpg",
+      "url": "https://web.archive.org/web/20060203092139im_/http://www.marvel.com/media/images/x3_thm_11.jpg"
+    },
+    {
+      "contentType": "image/jpeg",
+      "id": "cb009ac53f794b85",
+      "kind": "image",
+      "name": "x3_thm_09.jpg",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{ee5daa20-a7b8-493c-b6f1-f3efee61de1d}\\Temp/browser-use/assets/6e240fcd-be65-4f25-889e-e416d8ff97f5/cb009ac53f794b85.jpg",
+      "url": "https://web.archive.org/web/20060203092139im_/http://www.marvel.com/media/images/x3_thm_09.jpg"
+    },
+    {
+      "contentType": "image/jpeg",
+      "id": "e316e83e2c665a96",
+      "kind": "image",
+      "name": "x3_thm_12.jpg",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{ee5daa20-a7b8-493c-b6f1-f3efee61de1d}\\Temp/browser-use/assets/6e240fcd-be65-4f25-889e-e416d8ff97f5/e316e83e2c665a96.jpg",
+      "url": "https://web.archive.org/web/20060203092139im_/http://www.marvel.com/media/images/x3_thm_12.jpg"
+    },
+    {
+      "contentType": "image/jpeg",
+      "id": "8f148ad0a9a210b4",
+      "kind": "image",
+      "name": "x3_thm_13.jpg",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{ee5daa20-a7b8-493c-b6f1-f3efee61de1d}\\Temp/browser-use/assets/6e240fcd-be65-4f25-889e-e416d8ff97f5/8f148ad0a9a210b4.jpg",
+      "url": "https://web.archive.org/web/20060203092139im_/http://www.marvel.com/media/images/x3_thm_13.jpg"
+    },
+    {
+      "contentType": "image/jpeg",
+      "id": "8c36fe6447706ce1",
+      "kind": "image",
+      "name": "x3_thm_14.jpg",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{ee5daa20-a7b8-493c-b6f1-f3efee61de1d}\\Temp/browser-use/assets/6e240fcd-be65-4f25-889e-e416d8ff97f5/8c36fe6447706ce1.jpg",
+      "url": "https://web.archive.org/web/20060203092139im_/http://www.marvel.com/media/images/x3_thm_14.jpg"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "6ea64bc77e2d7ff0",
+      "kind": "image",
+      "name": "in_theatres.gif",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{ee5daa20-a7b8-493c-b6f1-f3efee61de1d}\\Temp/browser-use/assets/6e240fcd-be65-4f25-889e-e416d8ff97f5/6ea64bc77e2d7ff0.gif",
+      "url": "https://web.archive.org/web/20060203092139im_/http://www.marvel.com/media/images/in_theatres.gif"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "c6e89c2621f0a794",
+      "kind": "image",
+      "name": "video_dvd.gif",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{ee5daa20-a7b8-493c-b6f1-f3efee61de1d}\\Temp/browser-use/assets/6e240fcd-be65-4f25-889e-e416d8ff97f5/c6e89c2621f0a794.gif",
+      "url": "https://web.archive.org/web/20060203092139im_/http://www.marvel.com/media/images/video_dvd.gif"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "21d71999572c9450",
+      "kind": "image",
+      "name": "txt_also_in.gif",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{ee5daa20-a7b8-493c-b6f1-f3efee61de1d}\\Temp/browser-use/assets/6e240fcd-be65-4f25-889e-e416d8ff97f5/21d71999572c9450.gif",
+      "url": "https://web.archive.org/web/20060203092139im_/http://www.marvel.com/media/images/txt_also_in.gif"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "bcb579cea82dd9f5",
+      "kind": "image",
+      "name": "grey_dot.gif",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{ee5daa20-a7b8-493c-b6f1-f3efee61de1d}\\Temp/browser-use/assets/6e240fcd-be65-4f25-889e-e416d8ff97f5/bcb579cea82dd9f5.gif",
+      "url": "https://web.archive.org/web/20060203092139im_/http://www.marvel.com/media/images/grey_dot.gif"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "a2fb5e74756722b0",
+      "kind": "image",
+      "name": "grey_arrow.gif",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{ee5daa20-a7b8-493c-b6f1-f3efee61de1d}\\Temp/browser-use/assets/6e240fcd-be65-4f25-889e-e416d8ff97f5/a2fb5e74756722b0.gif",
+      "url": "https://web.archive.org/web/20060203092139im_/http://www.marvel.com/media/images/grey_arrow.gif"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "bcf89b97c6bad114",
+      "kind": "image",
+      "name": "spidrmn.gif",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{ee5daa20-a7b8-493c-b6f1-f3efee61de1d}\\Temp/browser-use/assets/6e240fcd-be65-4f25-889e-e416d8ff97f5/bcf89b97c6bad114.gif",
+      "url": "https://web.archive.org/web/20060203092139im_/http://www.marvel.com/globals/tout_images/heads/spidrmn.gif"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "68a5e64561d46e35",
+      "kind": "image",
+      "name": "spidrmn2.gif",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{ee5daa20-a7b8-493c-b6f1-f3efee61de1d}\\Temp/browser-use/assets/6e240fcd-be65-4f25-889e-e416d8ff97f5/68a5e64561d46e35.gif",
+      "url": "https://web.archive.org/web/20060203092139im_/http://www.marvel.com/globals/tout_images/heads/spidrmn2.gif"
+    },
+    {
+      "contentType": "image/jpeg",
+      "id": "6824d146a0b71ae4",
+      "kind": "image",
+      "name": "x3_BG.jpg",
+      "path": "C:\\Users\\RYZEN 7\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{ee5daa20-a7b8-493c-b6f1-f3efee61de1d}\\Temp/browser-use/assets/6e240fcd-be65-4f25-889e-e416d8ff97f5/6824d146a0b71ae4.jpg",
+      "url": "https://web.archive.org/web/20060203092139im_/http://www.marvel.com/media/images/x3_BG.jpg"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "1ca6c15f59e4e38d",
+      "kind": "image",
+      "name": "publishing_title.gif",
+      "path": "assets/publishing_title.gif",
+      "url": "https://web.archive.org/web/20060203092244im_/http://www.marvel.com/publishing/images/title.gif"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "6280a4945281d94c",
+      "kind": "image",
+      "name": "red_arrow.gif",
+      "path": "assets/red_arrow.gif",
+      "url": "https://web.archive.org/web/20060203092244im_/http://www.marvel.com/globals/red_arrow.gif"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "af68d270827a195d",
+      "kind": "image",
+      "name": "subscribe_now.gif",
+      "path": "assets/subscribe_now.gif",
+      "url": "https://web.archive.org/web/20060203092244im_/http://www.marvel.com/globals/subscribe_now.gif"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "b35d5ed9dced6a19",
+      "kind": "image",
+      "name": "catalog_promo.gif",
+      "path": "assets/catalog_promo.gif",
+      "url": "https://web.archive.org/web/20060203092244im_/http://www.marvel.com/globals/tout_images/red/catalog.gif"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "0a5b65960ee23023",
+      "kind": "image",
+      "name": "wallpaper_red.gif",
+      "path": "assets/wallpaper_red.gif",
+      "url": "https://web.archive.org/web/20060203092244im_/http://www.marvel.com/globals/tout_images/red/wallpaper_red.gif"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "d97800b1aad31c60",
+      "kind": "image",
+      "name": "avengers_feature_red.gif",
+      "path": "assets/avengers_feature_red.gif",
+      "url": "https://web.archive.org/web/20060203092244im_/http://www.marvel.com/globals/tout_images/red/avengers.gif"
+    },
+    {
+      "contentType": "image/jpeg",
+      "id": "a7f12d1558249e6f",
+      "kind": "image",
+      "name": "avengers2.jpg",
+      "path": "assets/avengers2.jpg",
+      "url": "https://web.archive.org/web/20060203092244im_/http://www.marvel.com/publishing/images/avengers2.jpg"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "77d6f298f398fdba",
+      "kind": "image",
+      "name": "avengers_head.gif",
+      "path": "assets/avengers_head.gif",
+      "url": "https://web.archive.org/web/20060203092244im_/http://www.marvel.com/globals/tout_images/heads/avengers2.gif"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "9c7dd6c2d3e0204e",
+      "kind": "image",
+      "name": "xmen_head.gif",
+      "path": "assets/xmen_head.gif",
+      "url": "https://web.archive.org/web/20060203092244im_/http://www.marvel.com/globals/tout_images/heads/xmen.gif"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "d000ea93d7c5fc8b",
+      "kind": "image",
+      "name": "avengers_feature_white.gif",
+      "path": "assets/avengers_feature_white.gif",
+      "url": "https://web.archive.org/web/20060203092244im_/http://www.marvel.com/globals/tout_images/white/avengers.gif"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "8b02b60939bad0ff",
+      "kind": "image",
+      "name": "hulk_feature_white.gif",
+      "path": "assets/hulk_feature_white.gif",
+      "url": "https://web.archive.org/web/20060203092244im_/http://www.marvel.com/globals/tout_images/white/thehulk.gif"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "55ca7f17696ba836",
+      "kind": "image",
+      "name": "daredevil_head.gif",
+      "path": "assets/daredevil_head.gif",
+      "url": "https://web.archive.org/web/20060203092244im_/http://www.marvel.com/globals/tout_images/heads/daredevil_head.gif"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "81cfc7c172206723",
+      "kind": "image",
+      "name": "xmen_feature_white.gif",
+      "path": "assets/xmen_feature_white.gif",
+      "url": "https://web.archive.org/web/20060203092244im_/http://www.marvel.com/globals/tout_images/white/xmen.gif"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "878a0dc430e2c682",
+      "kind": "image",
+      "name": "hulk_head.gif",
+      "path": "assets/hulk_head.gif",
+      "url": "https://web.archive.org/web/20060203092244im_/http://www.marvel.com/globals/tout_images/heads/hulk.gif"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "c99483254840659d",
+      "kind": "image",
+      "name": "daredevil_feature_white.gif",
+      "path": "assets/daredevil_feature_white.gif",
+      "url": "https://web.archive.org/web/20060203092244im_/http://www.marvel.com/globals/tout_images/white/daredevil.gif"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "32362c70cbf1ce2e",
+      "kind": "image",
+      "name": "out_this_week.gif",
+      "path": "assets/out_this_week.gif",
+      "url": "https://web.archive.org/web/20060203092244im_/http://www.marvel.com/publishing/images/out_this_week.gif"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "ea20cd42d7f91337",
+      "kind": "image",
+      "name": "sue_head.gif",
+      "path": "assets/sue_head.gif",
+      "url": "https://web.archive.org/web/20060203092244im_/http://www.marvel.com/globals/tout_images/heads/sue.gif"
+    },
+    {
+      "contentType": "image/gif",
+      "id": "d03f850cfdaa04af",
+      "kind": "image",
+      "name": "ff_tout_text.gif",
+      "path": "assets/ff_tout_text.gif",
+      "url": "https://web.archive.org/web/20060203092244im_/http://www.marvel.com/globals/tout_images/grey/ff_tout_text.gif"
+    },
+    {
+      "contentType": "image/jpeg",
+      "id": "b8a2227ad02fe966",
+      "kind": "image",
+      "name": "avengers_bg.jpg",
+      "path": "assets/avengers_bg.jpg",
+      "url": "https://web.archive.org/web/20060203092244im_/http://www.marvel.com/publishing/images/bgs/avengers_bg.jpg"
+    }
+  ],
+  "failures": [
+    {
+      "contentType": "text/html",
+      "id": "ec87466d438ca85a",
+      "name": "www.marvel.com",
+      "reason": "Asset response type text/html is not valid for stylesheet",
+      "url": "https://web.archive.org/web/20060130094917im_/http://www.marvel.com/"
+    },
+    {
+      "contentType": null,
+      "id": "ea18697926c497dc",
+      "name": "0.gif",
+      "reason": "Loaded resource fetch failed: Asset bundling failed; page fetch failed: Browser Use encountered an error interacting with this webpage: TypeError: Failed to fetch\n    at t.Function.call (https://web-static.archive.org/_static/js/wombat.js?v=o9P2E1FK:21:54745)\n    at $wbwindow.fetch (https://web-static.archive.org/_static/js/wombat.js?v=o9P2E1FK:21:73310)\n    at b9e (<anonymous>:1:42)\n    at <anonymous>:1:371",
+      "url": "https://athena.archive.org/0.gif?service=wb&server_name=wwwb-app247.us.archive.org&server_ms=1139&kind=pageview&timediff=0&locale=es-419&referrer=-&loadtime=3601&nav_to_done_ms=8195&iaprop_fontSize=25.6px&iaprop_devicePixelRatio=1&version=2&count=13"
+    }
+  ]
+}
